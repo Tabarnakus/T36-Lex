@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use T36-Lex, please cite it as below."
+type: dataset
+title: "T36-Lex 0.1 (candidate, untested): a lexicon and message grammar for AI-to-AI exchanges"
+version: "0.1.0-candidate"
+authors:
+  - alias: "Tabarnakus"
+license: CC-BY-4.0
+repository-code: "https://github.com/tabarnakus/T36-Lex"
+abstract: >-
+  T36-Lex is a candidate shared vocabulary (18 core principles) and an
+  experimental JSONL message grammar (LX/0.2, 10 acts) meant to help
+  different AI systems keep the same meaning for evidence, provenance,
+  scope and authority when they exchange messages. Candidate, not yet
+  tested: no claim that it is decoded identically by all AI systems.
+keywords:
+  - AI agents
+  - multi-agent communication
+  - provenance
+  - lexicon
+  - agent communication language
