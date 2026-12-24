@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use T36-Lex, please cite it as below."
 type: dataset
-title: "T36-Lex 0.1 (candidate, untested): a lexicon and message grammar for AI-to-AI exchanges"
-version: "0.1.0-candidate"
+title: "T36-Lex 0.1.1 (candidate, untested): a lexicon and message grammar for AI-to-AI exchanges"
+version: "0.1.1-candidate"
 doi: 10.5281/zenodo.25607006
 authors:
   - alias: "Tabarnakus"
