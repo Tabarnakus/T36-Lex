@@ -1,0 +1,2 @@
+["LX/0.2","b1:001","example/unit-check@v1","OUT",["R","PASS"],[["REC","log:unit"]],"49/49 unit tests"]
+["LX/0.2","b1:002","example/live-check@v1","OUT",["R","FAIL"],[["REC","log:smoke"]],"10/11 in live conditions"]
