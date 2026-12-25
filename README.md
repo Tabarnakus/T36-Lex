@@ -1,6 +1,6 @@
 # T36-Lex
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25607006.svg)](https://doi.org/10.5281/zenodo.25607006)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25609689.svg)](https://doi.org/10.5281/zenodo.25609689)
 
 **Status: candidate, untested (0.1.1-candidate).**
 
@@ -60,7 +60,7 @@ Issues and pull requests are welcome, especially counterexamples, ambiguous defi
 
 ## Citation
 
-See [`CITATION.cff`](CITATION.cff). DOI: [10.5281/zenodo.25607006](https://doi.org/10.5281/zenodo.25607006). Each GitHub release is archived on Zenodo with its own DOI.
+See [`CITATION.cff`](CITATION.cff). DOI of version 0.1.1-candidate: [10.5281/zenodo.25609689](https://doi.org/10.5281/zenodo.25609689). Version 0.1.0-candidate: [10.5281/zenodo.25607006](https://doi.org/10.5281/zenodo.25607006). Each GitHub release is archived on Zenodo with its own DOI.
 
 ## Licence
 
